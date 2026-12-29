@@ -13,6 +13,11 @@
 
 <br/>
 
+<a href="https://t.me/A2th2r"><img src="https://img.shields.io/badge/Telegram-@A2th2r-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram"/></a>
+<a href="https://wa.me/13479038422"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp"/></a>
+
+<br/><br/>
+
 <img src="https://komarev.com/ghpvc/?username=0xPhantomWolf&style=flat-square&color=E8590C&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -31,15 +36,31 @@ Full-stack engineer building **AI-native products** end to end — from immersiv
 
 <br/>
 
+## 🚀 Recent Work
+
+- **Document intelligence:** document Q&A and structured data extraction
+- **OCR pipelines:** text recognition and field extraction
+- **Web platforms:** production sites with real-time chat, authentication and content management
+
+<br/>
+
 ## 🧩 Tech Stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,threejs,tailwind,nodejs,fastify,prisma,postgres,redis,python,docker,vercel,git&perline=8" alt="tech stack" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,threejs,tailwind,nodejs,prisma,postgres,redis,py,docker,vercel,git&perline=7" alt="tech stack" />
 
 </div>
 
-<p align="center"><sub><b>AI / LLM</b> &nbsp;·&nbsp; OpenAI &nbsp;·&nbsp; Anthropic &nbsp;·&nbsp; LangChain &nbsp;·&nbsp; LlamaIndex &nbsp;·&nbsp; RAG &nbsp;·&nbsp; pgvector &nbsp;·&nbsp; Pinecone</sub></p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Fastify-0C1E3C?style=flat-square" alt="Fastify"/>
+  <img src="https://img.shields.io/badge/OpenAI-0C1E3C?style=flat-square" alt="OpenAI"/>
+  <img src="https://img.shields.io/badge/Anthropic-0C1E3C?style=flat-square" alt="Anthropic"/>
+  <img src="https://img.shields.io/badge/LangChain-0C1E3C?style=flat-square" alt="LangChain"/>
+  <img src="https://img.shields.io/badge/LlamaIndex-0C1E3C?style=flat-square" alt="LlamaIndex"/>
+  <img src="https://img.shields.io/badge/pgvector-0C1E3C?style=flat-square" alt="pgvector"/>
+  <img src="https://img.shields.io/badge/Pinecone-0C1E3C?style=flat-square" alt="Pinecone"/>
+</p>
 
 <br/>
 
@@ -47,14 +68,20 @@ Full-stack engineer building **AI-native products** end to end — from immersiv
 
 <div align="center">
 
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=0xPhantomWolf&show_icons=true&hide_border=true&theme=transparent&icon_color=E8590C&title_color=E8590C&text_color=808080" alt="stats"/>
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0xPhantomWolf&layout=compact&hide_border=true&theme=transparent&title_color=E8590C&text_color=808080&langs_count=8" alt="top languages"/>
+<img height="160" src="./profile/stats.svg" alt="GitHub stats"/>
+<img height="160" src="./profile/top-langs.svg" alt="Top languages"/>
 
 <br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xPhantomWolf&hide_border=true&background=00000000&ring=E8590C&fire=E8590C&stroke=E8590C&currStreakLabel=E8590C&sideLabels=808080&dates=808080&currStreakNum=808080&sideNums=808080" alt="streak"/>
 
 </div>
+
+<br/>
+
+## 💬 Let's Talk
+
+Have a project in mind? Message me on [Telegram](https://t.me/A2th2r) or [WhatsApp](https://wa.me/13479038422).
 
 <br/>
 
