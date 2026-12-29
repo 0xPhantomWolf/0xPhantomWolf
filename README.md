@@ -121,10 +121,6 @@ Full-stack engineer building **AI-native products** end to end — from immersiv
 
 <img height="160" src="./profile/top-langs.svg" alt="Top languages"/>
 
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=0xPhantomWolf&hide_border=true&background=00000000&ring=E8590C&fire=E8590C&stroke=E8590C&currStreakLabel=E8590C&sideLabels=808080&dates=808080&currStreakNum=808080&sideNums=808080" alt="streak"/>
-
 </div>
 
 <br/>

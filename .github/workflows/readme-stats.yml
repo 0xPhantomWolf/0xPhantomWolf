@@ -20,11 +20,12 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
+      # Counts only my own public repos. HTML is hidden because it is mostly generated build reports.
       - name: Top languages card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&hide_border=true&theme=transparent&title_color=E8590C&text_color=808080
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide=html&exclude_repo=Claude-Code-MD,Claude-Code-Repo-Managers-ClaudeMD,Flutter-CatTalk,Reconocimiento-de-Voz-a-Texto-con-Php-Laravel-Jquery-Javascript-and-Mysql,WOW,akila-audit-dmarc,anti-bot,backend-starter-ts,can.viewify,claude-code-mastery,coffe-shop,convertir-imagen-en-PDF-con-Python,digital-clock,erenelmaci,greetings-card,javascript-algorithms,modern-web-and-app-development,movie-stack,nextjs-starter,simple-to-do-list,validation-form&hide_border=true&theme=transparent&title_color=E8590C&text_color=808080
           path: profile/top-langs.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
