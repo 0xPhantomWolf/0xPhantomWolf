@@ -132,5 +132,5 @@ Have a project in mind? Message me on [Telegram](https://t.me/A2th2r) or [WhatsA
 <br/>
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:E8590C,100:0C1E3C&height=90&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D9373,100:0C1E3C&height=90&section=footer" width="100%" alt="footer"/>
 </div>
