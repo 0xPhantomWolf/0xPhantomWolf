@@ -18,7 +18,6 @@
 
 <br/>
 
-<a href="https://portfolio-0xphantomwolf.vercel.app"><img src="https://img.shields.io/badge/Portfolio-View_my_work-E8590C?style=for-the-badge" alt="View my portfolio"/></a>
 <a href="https://t.me/A2th2r"><img src="https://img.shields.io/badge/Telegram-@A2th2r-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram"/></a>
 <a href="https://wa.me/13479038422"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp"/></a>
 
