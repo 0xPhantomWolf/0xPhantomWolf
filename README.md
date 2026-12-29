@@ -13,7 +13,7 @@
 </a>
 
 <a href="https://github.com/0xPhantomWolf">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=E8590C&center=true&vCenter=true&width=640&lines=Designing+AI-native+products;Next.js+%2B+Fastify+%2B+PostgreSQL;RAG+pipelines+%7C+LLM+apps+%7C+AI+agents;Immersive+3D+web+experiences" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=0D9373&center=true&vCenter=true&width=640&lines=Designing+AI-native+products;Next.js+%2B+Fastify+%2B+PostgreSQL;RAG+pipelines+%7C+LLM+apps+%7C+AI+agents;Immersive+3D+web+experiences" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -21,7 +21,7 @@
 <a href="https://t.me/A2th2r"><img src="https://img.shields.io/badge/Telegram-@A2th2r-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram"/></a>
 <a href="https://wa.me/13479038422"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp"/></a>
 
-<img src="https://komarev.com/ghpvc/?username=0xPhantomWolf&style=flat-square&color=E8590C&label=PROFILE+VIEWS" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=0xPhantomWolf&style=flat-square&color=0D9373&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
 
