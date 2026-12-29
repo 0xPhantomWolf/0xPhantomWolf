@@ -8,7 +8,7 @@
 <a href="https://github.com/0xPhantomWolf">
   <picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="./assets/hero-still.webp" />
-    <img src="./assets/hero.webp" width="100%" alt="AI Full Stack Engineer. Building what's next with AI + full-stack. A 3D wolf head dissolves into a hologram and rebuilds itself." />
+    <img src="./assets/hero.webp" width="100%" alt="AI Full Stack Engineer. Building what's next with AI + full-stack. A realistic 3D wolf turns its head inside a glowing ring of light." />
   </picture>
 </a>
 
