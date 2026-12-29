@@ -16,8 +16,6 @@
 <a href="https://t.me/A2th2r"><img src="https://img.shields.io/badge/Telegram-@A2th2r-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Message me on Telegram"/></a>
 <a href="https://wa.me/13479038422"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp"/></a>
 
-<br/><br/>
-
 <img src="https://komarev.com/ghpvc/?username=0xPhantomWolf&style=flat-square&color=E8590C&label=PROFILE+VIEWS" alt="Profile views"/>
 
 </div>
@@ -68,10 +66,9 @@ Full-stack engineer building **AI-native products** end to end — from immersiv
 
 <div align="center">
 
-<img height="160" src="./profile/stats.svg" alt="GitHub stats"/>
 <img height="160" src="./profile/top-langs.svg" alt="Top languages"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=0xPhantomWolf&hide_border=true&background=00000000&ring=E8590C&fire=E8590C&stroke=E8590C&currStreakLabel=E8590C&sideLabels=808080&dates=808080&currStreakNum=808080&sideNums=808080" alt="streak"/>
 
